@@ -27,14 +27,9 @@ I'm a passionate Full Stack Developer and Data Scientist.
 
 
 ## 📫 Let's Connect
-- LinkedIn: [Aniket Mishra](https://www.linkedin.com/in/aniketmishraceo)
+- LinkedIn: [Aniket Mishra](https://www.linkedin.com/in/heyaniketmishra)
 - Twitter: [@aniket_mishra](https://twitter.com/the_avyakta)
 <!-- - Portfolio: [aniketmishra.com](https://www.aniketmishra.com) -->
-
-
-## 📈 GitHub Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=heyaniketmishra&layout=compact)
 
 ## ⚡ Fun Fact
 I love to travel and explore new destinations.
